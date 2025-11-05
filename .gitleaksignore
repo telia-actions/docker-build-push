@@ -8,3 +8,8 @@ fc7e9a2b38ce40c2cdb7c05c07d3a12b9e541f37:__tests__/buildx.test.ts:generic-api-ke
 bf051e62373958111291d9f00ca28efdff53bddd:__tests__/context.test.ts:generic-api-key:91
 08566ae0e1d3733817b590602e1493cffe6ff1b4:__tests__/context.test.ts:generic-api-key:95
 32351da9d7e807c843c344055923406763073ac0:.github/workflows/ci.yml:generic-api-key:95
+af7537dc3e48722a6f45c3fed8a2be6a340d156b:.github/e2e/nexus/install.sh:curl-auth-user:84
+d8823bfaed2a82c6f5d4799a2f8e86173c461aba:__tests__/fixtures/github-repo.json:generic-api-key:107
+d8823bfaed2a82c6f5d4799a2f8e86173c461aba:__tests__/fixtures/github-repo.json:generic-api-key:244
+d8823bfaed2a82c6f5d4799a2f8e86173c461aba:__tests__/fixtures/github-repo.json:generic-api-key:355
+30a32246ba33d11ce2a05b9be7492178620ec1e1:__tests__/context.test.ts:generic-api-key:507
